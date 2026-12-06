@@ -14,7 +14,7 @@ Languages & Frameworks
 `Python` · `JavaScript` · `HTML` · `CSS` · `Django / Flask` · `React` 
 
 Tools 
-`Git` · `GitHub` · `VS Code` · `PostgreSQL` · `Docker` React, Vue.js, Node.js, PHP, API Testing
+`Git` · `GitHub` · `VS Code` · `PostgreSQL` · `Docker`
 
 📌 Featured / Recent Work
 
